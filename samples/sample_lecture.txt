@@ -1,0 +1,19 @@
+Operating Systems - Lecture 4: CPU Scheduling
+
+A process is a program in execution. The CPU scheduler decides which ready process runs next.
+Goals: maximise CPU utilisation and throughput, minimise turnaround time, waiting time and response time.
+
+First-Come First-Served (FCFS): processes run in arrival order. Simple, but suffers from the convoy effect,
+where short processes wait behind one long process.
+
+Shortest Job First (SJF): runs the process with the shortest next CPU burst. Provably optimal for average
+waiting time, but the burst length must be predicted (e.g. exponential averaging) and long jobs can starve.
+
+Round Robin (RR): each process gets a fixed time quantum, then goes to the back of the ready queue.
+If the quantum is too large RR behaves like FCFS; too small and context-switch overhead dominates.
+
+Priority scheduling: the highest priority runs first. Starvation is solved by aging, which gradually
+raises the priority of waiting processes.
+
+Multilevel feedback queues: several queues with different policies; processes move between queues based on
+their behaviour. Exam note: past papers always ask you to compute average waiting time for FCFS, SJF and RR.
