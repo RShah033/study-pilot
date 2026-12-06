@@ -46,7 +46,7 @@ Exports go to `output/`; saved lectures and quiz progress go to `data/` (delete 
 - `Models.java`: data classes
 
 ## Video
-- StudyPilot_Brunel_Genesis (1) (1).pdf contains my explanation of the code.
+- StudyPilot_Brunel_Genesis (1) (1).mp4 contains my explanation of the code.
 - It consists of how it works, and skills learnt from the project.
 
 
